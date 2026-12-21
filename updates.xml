@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gupdate xmlns="http://www.google.com/update2/response" protocol="2.0">
+  <app appid="nifbfmjmbfpfabkcmhafcababikkoehj">
+    <updatecheck codebase="https://bic108sjs-art.github.io/hub/ReadAlong-0.2.0.crx" version="0.2.0"/>
+  </app>
+</gupdate>
